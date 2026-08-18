@@ -47,7 +47,7 @@ Com o emulador aberto e rodando:
 1. Abra o terminal na pasta raiz do projeto.
 2. Execute o comando para iniciar o servidor do Expo:
    ```bash
-   npm start
+   npm dev
    ```
 3. No terminal onde o Expo está rodando, pressione a tecla `a` para abrir o aplicativo no emulador Android.
 4. O Expo Go (ou o app nativo caso esteja utilizando prebuild) será instalado automaticamente no emulador e o aplicativo será carregado.
